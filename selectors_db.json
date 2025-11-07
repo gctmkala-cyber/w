@@ -1,0 +1,19 @@
+{
+  "chat_ready": [
+    "div[contenteditable='true'][data-tab='10']",
+    "div[contenteditable='true'][role='textbox']",
+    "footer div[contenteditable='true']"
+  ],
+  "send_button": [
+    "button[aria-label='Send']",
+    "span[data-icon='send']"
+  ],
+  "media_uploader": [
+    "input[type='file']",
+    "div input[type='file']"
+  ],
+  "media_caption": [
+    "div[contenteditable='true'][data-tab='6']",
+    "div[contenteditable='true'][data-testid='media-caption-input']"
+  ]
+}

@@ -1,0 +1,14 @@
+delays:
+  send_min_seconds: 5
+  send_max_seconds: 12
+  pause_every_n: 10
+  pause_min_minutes: 3
+  pause_max_minutes: 6
+limits:
+  per_hour: 120
+  restart_chromium_hours: 4
+logging:
+  mask_phones: true
+ocr:
+  enable: false
+  language: "rus"
